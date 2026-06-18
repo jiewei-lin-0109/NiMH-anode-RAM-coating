@@ -1,0 +1,15 @@
+# Temp files
+~$*.docx
+~$*.doc
+*.tmp
+temp_report*.docx
+
+# Claude Code
+.claude/
+
+# Windows
+Thumbs.db
+*.lnk
+
+# Office
+*.tmp
